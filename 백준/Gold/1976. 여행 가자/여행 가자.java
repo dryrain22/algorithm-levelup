@@ -1,7 +1,6 @@
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.util.StringTokenizer;
-import java.util.Arrays;
 
 class Main
 {       
@@ -71,10 +70,10 @@ class Main
         }
 
         int first = plan[1];
-        int root = parent[first];
+        int root = find(first);
         boolean isConnected = true;
         for (int i = 2; i <= M; i++) {
-            if (parent[plan[i]] != root) {
+            if (find(plan[i]) != root) {
                 isConnected = false;
             }
         }
